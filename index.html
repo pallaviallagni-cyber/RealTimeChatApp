@@ -1,0 +1,88 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ChatWave - Real Time Chat</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="container">
+        <header class="header">
+            <h1>ChatWave</h1>
+            <p>Real-Time Chat Application</p>
+        </header>
+
+        <section id="authSection" class="auth-section">
+            <h2>Welcome to ChatWave</h2>
+
+            <input
+                type="email"
+                id="email"
+                placeholder="Enter your email"
+                autocomplete="email"
+            >
+
+            <input
+                type="password"
+                id="password"
+                placeholder="Enter your password"
+                autocomplete="current-password"
+            >
+
+            <div class="auth-buttons">
+                <button id="registerBtn">Create Account</button>
+                <button id="loginBtn">Login</button>
+            </div>
+
+            <p id="authMessage" class="message"></p>
+        </section>
+
+        <section id="chatSection" hidden>
+
+            <div class="chat-header">
+                <div>
+                    <h2>Chat Room</h2>
+                    <p id="currentUser"></p>
+                </div>
+
+                <button id="logoutBtn" class="logout-btn">
+                    Logout
+                </button>
+            </div>
+
+            <div class="user-status">
+                <span id="statusDot"></span>
+                <span id="statusText">Connecting...</span>
+            </div>
+
+            <div class="online-users">
+                <h3>ChatWave Users</h3>
+                <div id="usersList"></div>
+            </div>
+
+            <div id="messages" class="messages"></div>
+
+            <div id="typingIndicator" class="typing-indicator"></div>
+
+            <form id="messageForm" class="message-form">
+                <input
+                    type="text"
+                    id="messageInput"
+                    placeholder="Type a message..."
+                    autocomplete="off"
+                    required
+                >
+                <button type="submit" id="sendBtn">Send</button>
+            </form>
+
+            <p id="chatMessage" class="message"></p>
+
+        </section>
+    </main>
+
+<script type="module" src="./script.js"></script>
+</body>
+</html>
