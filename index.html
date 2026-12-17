@@ -14,9 +14,37 @@
             <h1>ChatWave</h1>
             <p>Real-Time Chat Application</p>
         </header>
+<section id="authSection" class="auth-section">
+    <h2>Welcome to ChatWave</h2>
 
-        <section id="authSection" class="auth-section">
-            <h2>Welcome to ChatWave</h2>
+    <form id="authForm" novalidate>
+        <input
+            type="email"
+            id="email"
+            placeholder="Enter your email"
+            autocomplete="username"
+        >
+
+        <input
+            type="password"
+            id="password"
+            placeholder="Enter your password"
+            autocomplete="current-password"
+        >
+
+        <div class="auth-buttons">
+            <button type="button" id="registerBtn">
+                Create Account
+            </button>
+
+            <button type="button" id="loginBtn">
+                Login
+            </button>
+        </div>
+    </form>
+
+    <p id="authMessage" class="message"></p>
+</section>
 
             <input
                 type="email"
